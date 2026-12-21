@@ -1,0 +1,35 @@
+{
+  "matches": 1195,
+  "test_matches": 239,
+  "model": "Logistic regression",
+  "accuracy": 0.785,
+  "brier": 0.146,
+  "log_loss": 0.441,
+  "accuracy_by_stage": {
+    "overs_0_6": 0.735,
+    "overs_6_15": 0.791,
+    "overs_15_20": 0.849
+  },
+  "all_models": {
+    "Gradient boosting": {
+      "accuracy": 0.779,
+      "brier": 0.151,
+      "log_loss": 0.456,
+      "accuracy_by_stage": {
+        "overs_0_6": 0.719,
+        "overs_6_15": 0.787,
+        "overs_15_20": 0.85
+      }
+    },
+    "Logistic regression": {
+      "accuracy": 0.785,
+      "brier": 0.146,
+      "log_loss": 0.441,
+      "accuracy_by_stage": {
+        "overs_0_6": 0.735,
+        "overs_6_15": 0.791,
+        "overs_15_20": 0.849
+      }
+    }
+  }
+}
